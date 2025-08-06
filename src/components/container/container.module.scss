@@ -1,0 +1,7 @@
+@use 'main' as *;
+
+.container {
+  max-width: rem(1720);
+  margin: 0 auto;
+  padding-inline: rem(16);
+}

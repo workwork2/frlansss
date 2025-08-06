@@ -1,0 +1,35 @@
+@use '../helpers/functions' as *;
+@use '../helpers/media' as *;
+
+:root {
+  --gradient-start-color: #ff4d00;
+  --gradient-end-color: #ff6b2b;
+  --bacggr-color: #d7d7d7;
+  --color-light: #ffffff;
+  --color-dark: #191919;
+  --color-button-port: #000000;
+  --color-hub: #ff4d00;
+  --dark-gradient-start-color: #191919;
+  --dark-gradient-end-color: #2d2d2d;
+  --color-dark-15: #262626;
+  --color-dark-20: #333333;
+  --color-dark-40: #666666;
+  --color-gray-50: #7e7e81;
+  --color-gray-60: #989898;
+  --color-accent: #ffd11a;
+  --color-red: #ff5500;
+  --border: #{rem(1)} solid var(--color-dark-15);
+  --font-family-base: 'Inter', sans-serif;
+  --font-family-accent: 'Kumbh Sans', sans-serif;
+  --container-width: #{rem(1720)};
+  --container-padding-x: #{rem(16)};
+  --transition-duration: 0.2s;
+  --gradient: linear-gradient(var(--color-dark-10), var(--color-dark-10))
+      padding-box,
+    linear-gradient(45deg, var(--color-dark-15) 64%, var(--color-accent) 136%)
+      border-box;
+
+  @include laptop {
+    --container-width: #{rem(1280)};
+  }
+}
